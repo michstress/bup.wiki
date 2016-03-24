@@ -10,6 +10,7 @@ Recovery:
 - On apartment lost, you will need to retrieve the HDD with initial backup, copy it to new HDD, retrieve incremetnal backups from cloud, decrypt it and apply to new HDD copy
 
 My setup:
+
 _______________________________
 | NAS                          |
 | +- MyData 1TB                |   (optional)
