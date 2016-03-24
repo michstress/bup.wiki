@@ -1,4 +1,4 @@
-This script (bup.py) is intended to be called in regular time intervals (automated) in order to organize automated backups
+This script is intended to be called in regular time intervals (automated) in order to organize automated backups
 
 By utilizing this script your data should be safe against:
 - HDD failure: A backup on external HDD + data on usb device will recover your complete data.
@@ -10,20 +10,19 @@ Recovery:
 - On apartment lost, you will need to retrieve the HDD with initial backup, copy it to new HDD, retrieve incremetnal backups from cloud, decrypt it and apply to new HDD copy
 
 My setup:
-
-_______________________________
-| NAS                          |
-| +- MyData 1TB                |   (optional)
-| +- CloudSync 100GB           |  _____|_______
-| +- IncBackups 500GB          |__| USB-Stick |   
-| +- targz (local or on usb) => __  100GB     |
-|______________________________|  |___________|      __     __   ____
-_________________                                  _/  \___/  \_/    \
-| Backup HDD at |                                 /   Cloud Drive____/
-| friends place |                                 \___ 100GB ____/
-| (1TB)         |                                    \______/
-|_______________|
-
+    _______________________________
+    | NAS                          |
+    | +- MyData 1TB                |   (optional)
+    | +- CloudSync 100GB           |  _____|_______
+    | +- IncBackups 500GB          |__| USB-Stick |   
+    | +- targz (local or on usb) => __  100GB     |
+    |______________________________|  |___________|      __     __   ____
+    _________________                                  _/  \___/  \_/    \
+    | Backup HDD at |                                 /   Cloud Drive____/
+    | friends place |                                 \___ 100GB ____/
+    | (1TB)         |                                    \______/
+    |_______________|
+    
 This is the most low cost setup I could think of which still ensures no data get's lost.
 You can have a more easy backup solution if you invest in more cloud space and or a friends place,
 and buy a NAS, which does rsync regularily, capturing data from your place.
